@@ -13,7 +13,8 @@ The following document is intended to outline several changes to the EQUELLA ver
   - Will be guaranteed to be forward compatible unless a database migration is required
   - Not suited for production deployments 
   - Should list any “breaking changes” - (e.g. language strings may change, CSS theme might need an overhaul, deprecated features may be removed)
-- Stable - After the “Beta” release stream contains all the intended features/fixes and these have been tested by the appropriate stakeholders, it then becomes the new Stable release stream (e.g. 6.6-Beta becomes 6.6-Stable). At this point we make certain guarantees about what ends up on the stable stream:
+- Release candidates - When the Beta stream contains all the intended features/fixes, the Beta stream versioning starts being labelled with "RC1" which signifies that it will be tested by the appropriate stakeholders and has the potential to become the next Stable release. If the stakeholders aren't happy with the build, appropriate changes are made and the version will be incremented to RC2 etc and tested again.
+- Stable - After a “Release candidate” has been accepted by the Stakeholders, the Beta stream then becomes the new Stable release stream (e.g. 6.6-Beta becomes 6.6-Stable). At this point we make certain guarantees about what ends up on the stable stream:
   - Only fixes which don’t migrate the database - code changes only
   - Will be guaranteed to be forward and backward compatible (so that rolling back within a version (e.g., 6.5) can happen without the need for a backup)
   - Enhancements can be added but they will be extremely low impact (e.g. better logging, for example)
