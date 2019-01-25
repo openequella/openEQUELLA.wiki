@@ -1,1 +1,1 @@
-Welcome to the Equella wiki!
+Welcome to the openEQUELLA wiki!
