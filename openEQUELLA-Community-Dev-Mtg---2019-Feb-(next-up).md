@@ -1,16 +1,27 @@
 # openEQUELLA Community Dev Mtg
+
 2019-01-31 (US) / 2019-02-01 (AU)
 
 ## Attendees
+
 TBD
 
 ## Working Agenda
 
 ### Specific Topics
-* PR - build: configure renovate bot ( https://github.com/equella/Equella/pull/719 )
-* Git flow discussion ( https://groups.google.com/a/apereo.org/forum/?utm_medium=email&utm_source=footer#!msg/equella-dev/eByBtgZcHnk/GaWIKF4dEwAJ )
+
+* Merge the equella/equella-autotests into the equella/Equella repo (I Stevenson)
+* Code Climate (I Stevenson)
+* Concerns with PRs which make changes across the whole repo (I Stevenson)
+* PRs
+  * PR - build: configure renovate bot ( https://github.com/equella/Equella/pull/719 )
+  * PRs - Storing IntelliJ Project Settings
+* Git flow discussion ( https://groups.google.com/a/apereo.org/d/msg/equella-dev/eByBtgZcHnk/GaWIKF4dEwAJ )
+* GitHub Org and Repo names - should they be changed to openEQUELLA? (I Stevenson)
+* equella.github.io landing page (I Stevenson)
 
 ### General Topics
+
 * Discuss code enhancements since last Dev mtg
 * Review tech choices, code structures, direction
 * Any tech debt concerns
@@ -18,4 +29,5 @@ TBD
 * Q&A
 
 ## Minutes
+
 TBD
