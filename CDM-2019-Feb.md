@@ -1,4 +1,4 @@
-# openEQUELLA Community Dev Mtg
+# openEQUELLA Community Dev Meeting February 2019
 
 2019-01-31 (US) / 2019-02-01 (AU)
 
