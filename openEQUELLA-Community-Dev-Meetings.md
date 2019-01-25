@@ -1,0 +1,5 @@
+Once a month there are public openEQUELLA Community Dev Meetings. Notifications for these are posted to the [dev mailing list]() and all are welcome to attend.
+
+## Meeting Notes
+
+* [2019/2]()
