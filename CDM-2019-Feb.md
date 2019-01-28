@@ -11,14 +11,15 @@ TBD
 ### Specific Topics
 
 * Merge the equella/equella-autotests into the equella/Equella repo (I Stevenson)
+* oEQ Java Versions and the future (I Stevenson)
 * Code Climate (I Stevenson)
+* Git flow discussion ( https://groups.google.com/a/apereo.org/d/msg/equella-dev/eByBtgZcHnk/GaWIKF4dEwAJ )
+* GitHub Org and Repo names - should they be changed to openEQUELLA? (I Stevenson)
+* equella.github.io landing page (I Stevenson)
 * Concerns with PRs which make changes across the whole repo (I Stevenson)
 * PRs
   * PR - build: configure renovate bot ( https://github.com/equella/Equella/pull/719 )
   * PRs - Storing IntelliJ Project Settings
-* Git flow discussion ( https://groups.google.com/a/apereo.org/d/msg/equella-dev/eByBtgZcHnk/GaWIKF4dEwAJ )
-* GitHub Org and Repo names - should they be changed to openEQUELLA? (I Stevenson)
-* equella.github.io landing page (I Stevenson)
 
 ### General Topics
 
