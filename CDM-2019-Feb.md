@@ -107,3 +107,17 @@ Chris B, Aaron H, Cath F, Christian M, Ian S, Jolse M, Nick , Sam
       * It would be an optional choice
       * Implementation will be component based
       * It will be different charting / analysis than BIRT, both for the old and new UI
+
+### Action Items
+
+| Action Item                                                                              | Person                |
+|------------------------------------------------------------------------------------------|-----------------------|
+| Merge equella-autotests into Equella                                                     | I Stevenson           |
+| Discuss next steps for providing an Admin Console package                                | C Beach & I Stevenson |
+| Remove Code Climate from GitHub checks                                                   | I Stevenson           |
+| Add GitHub Issues to look into incorporating CheckStyle and ScalaCheck                   | I Stevenson           |
+| Check if there is a priority to change the GitHub organisation and repo name             | C Beach               |
+| Check what project/org Equella should be under                                           | C Beach               |
+| Prepare discussion on JS testing for next CDM                                            | C Murphy              |
+| Distribute to dev mailing list ideas for Java/JS Code Style to adopt (probably Google's) | C Murphy              |
+| Distribute to dev mailing list ideas for Scala/Purescript Code Style to adopt            | J Maginnis            |
