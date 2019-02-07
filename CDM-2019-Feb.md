@@ -59,10 +59,10 @@ Chris B, Aaron H, Cath F, Christian M, Ian S, Jolse M, Nick , Sam
   * develop has been setup, and configured as the github default branch for ease of opening PRs
   * git flow was suggested since there is experience on the team and its a standard newcomers can use
   * Proposal:  
-  * develop and master are the long-lived branches
-  * master is the latest stable branch (release) of the app
-  * 'releases' are tagged on the master branch
-  * if a backport needs to occur on something earlier then the latest stable branch (ie master), then a release branch off of master would be created and persisted.
+    * develop and master are the long-lived branches
+    * master is the latest stable branch (release) of the app
+    * 'releases' are tagged on the master branch
+    * if a backport needs to occur on something earlier then the latest stable branch (ie master), then a release branch off of master would be created and persisted.
   * No concerns from the group.  
   * Action item:  Update the readme (Ian S)
 * GitHub Org and Repo names - should they be changed to openEQUELLA? (I Stevenson)
@@ -113,6 +113,7 @@ Chris B, Aaron H, Cath F, Christian M, Ian S, Jolse M, Nick , Sam
 | Action Item                                                                              | Person                |
 |------------------------------------------------------------------------------------------|-----------------------|
 | Merge equella-autotests into Equella                                                     | I Stevenson           |
+| Update README.md to tell people which branch to use under Git Flow                       | I Stevenson           |
 | Discuss next steps for providing an Admin Console package                                | C Beach & I Stevenson |
 | Remove Code Climate from GitHub checks                                                   | I Stevenson           |
 | Add GitHub Issues to look into incorporating CheckStyle and ScalaCheck                   | I Stevenson           |
