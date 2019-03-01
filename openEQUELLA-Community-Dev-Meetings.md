@@ -2,5 +2,6 @@ Once a month there are public openEQUELLA Community Dev Meetings. Notifications 
 
 ## Meeting Notes
 
+* [2019/4](https://github.com/equella/Equella/wiki/CDM-2019-04)
 * [2019/3](https://github.com/equella/Equella/wiki/CDM-2019-03)
 * [2019/2](https://github.com/equella/Equella/wiki/CDM-2019-Feb)
