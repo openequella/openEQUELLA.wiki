@@ -20,6 +20,7 @@ List of attendees: ...
 * Any tech debt concerns
 * Open PRs to discuss
 * Q&A
+* Assign next Chair and Scribe
 
 ### Specific Topics
 
