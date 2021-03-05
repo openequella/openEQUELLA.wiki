@@ -1,4 +1,4 @@
-## Community Developer Meeting Notes
+## CDM Notes
 
 
 ### 2021
